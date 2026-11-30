@@ -1,0 +1,38 @@
+[
+  {
+    "name": "SnipHarbor",
+    "url": "https://snipharbor.app",
+    "icon": "https://icons.duckduckgo.com/ip3/snipharbor.app.ico",
+    "slug": "snip-harbor",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 469,
+    "timeDay": 469,
+    "timeWeek": 469,
+    "timeMonth": 469,
+    "timeYear": 469,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "SnipHarbor API",
+    "url": "https://snipharbor.app/readyz",
+    "icon": "https://icons.duckduckgo.com/ip3/snipharbor.app.ico",
+    "slug": "snip-harbor-api",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 152,
+    "timeDay": 152,
+    "timeWeek": 152,
+    "timeMonth": 152,
+    "timeYear": 152,
+    "dailyMinutesDown": {}
+  }
+]
