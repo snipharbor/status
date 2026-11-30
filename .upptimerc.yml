@@ -9,6 +9,9 @@ sites:
   # 503 while the app is down or its encryption key is locked
   - name: SnipHarbor API
     url: https://snipharbor.app/readyz
+  # 503 when the code execution service (glot) does not answer, and when the API is down
+  - name: Code execution
+    url: https://snipharbor.app/ready
 
 status-website:
   cname: status.snipharbor.app
